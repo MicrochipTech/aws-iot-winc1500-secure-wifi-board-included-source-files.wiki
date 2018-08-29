@@ -11,11 +11,11 @@ PC need to install SAM-BA V2.18 (boot-loader GUI tool) to program firmware with 
 
 After install SAM-BA V2.18, you need to configure the GUI by below steps to make it work with the WINC1500 Secure Wi-Fi Board:
 
-1. Cope the folder [saml21_wsenbrd](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/tree/master/sam-ba)\ to C:\Program Files (x86)\Atmel\sam-ba_2.18\tcl_lib
+1. Cope the folder [saml21_wsenbrd](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board-included-source-files/tree/master/sam-ba)\ to C:\Program Files (x86)\Atmel\sam-ba_2.18\tcl_lib
 
 1. rename the boards.tcl to boards_old.tcl in C:\Program Files (x86)\Atmel\sam-ba_2.18\tcl_lib
 
-1. copy boards.tcl in folder [sam-ba](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/tree/master/sam-ba) to C:\Program Files (x86)\Atmel\sam-ba_2.18\tcl_lib
+1. copy boards.tcl in folder [sam-ba](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board-included-source-files/tree/master/sam-ba) to C:\Program Files (x86)\Atmel\sam-ba_2.18\tcl_lib
 
 # **Java**
 
@@ -33,31 +33,31 @@ https://www.python.org/downloads/release/python-366/ \
 
 
 When installing Python, check 'Add Python 3.6 to PATH'. \
-![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/030-software-installation-pic-1.png)
+![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board-included-source-files/blob/master/doc/wiki-images/030-software-installation-pic-1.png)
 
 Choose 'Customize Installation' and make sure everything is selected. \
-![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/031-software-installation-pic-2.png)
+![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board-included-source-files/blob/master/doc/wiki-images/031-software-installation-pic-2.png)
 
 
 
  Click Next, then select 'Install for all users' and 'Precompile standard library'. \
-![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/032-software-installation-pic-3.png)
+![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board-included-source-files/blob/master/doc/wiki-images/032-software-installation-pic-3.png)
 Click Install
 
 After install success, user needs to ensure the PC is using the correct Python version. This can be check by typing “python” Window command prompt \
-![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/033-software-installation-pic-4.png)
+![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board-included-source-files/blob/master/doc/wiki-images/033-software-installation-pic-4.png)
 
 For Window PC, if the Python version is not correct, user can check only if only Python 3.6 is added the Environment Variable Path. Remove other python tools which are added to the Environment Variable Path.\
 To check the Environment Variable, 
 click the Window logo key -> type “System” and enter to it -> Advanced system settings -> select Advance Tab -> click Environment Variables -> check the Path User variables and Path System variables \
-![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/034-software-installation-pic-5.png)
+![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board-included-source-files/blob/master/doc/wiki-images/034-software-installation-pic-5.png)
 
 # **Python Packages**
 You will be using the Python package manager (pip) to install the required packages used in this guide.
-Locate requirements.txt in the directory [ProvisionScripts](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/tree/master/ProvisionScripts).
+Locate requirements.txt in the directory [ProvisionScripts](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board-included-source-files/tree/master/ProvisionScripts).
 Open the start menu (bottom left window) and search for 'cmd'
 Right-click on 'Command Prompt (CMD)' and select 'Run as Administrator' \
-![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/blob/master/doc/wiki-images/035-software-installation-pic-6.png)
+![](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board-included-source-files/blob/master/doc/wiki-images/035-software-installation-pic-6.png)
 
  
 In command prompt, navigate to the directory and run the following command:\
