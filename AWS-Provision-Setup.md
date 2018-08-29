@@ -6,11 +6,11 @@ If the board did not provision with the credentials or you want to provision the
 1. Create a device certificate using the CSR and signer CA.
 1. Send the device certificate, signer certificate and AWS connection information to the board.
 
-The pythons scripts in [/ProvisionScripts](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/tree/master/ProvisionScripts) are used to perform the above tasks.
+The pythons scripts in [/ProvisionScripts](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board-included-source-files/tree/master/ProvisionScripts) are used to perform the above tasks.
 
 **Steps**
 
-A) Go to folder [/ProvisionScripts](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board/tree/master/ProvisionScripts)
+A) Go to folder [/ProvisionScripts](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board-included-source-files/tree/master/ProvisionScripts)
 
 B) Copy the latest firmware to folder /ProvisionScripts 
 1) Copy the file "...demo_ECC.bin" from folder "/mcu-firmware/saml21g18b_sensor_board_demo/saml21g18b_sensor_board_demoDebug" -> folder "ProvisionScripts/" 
