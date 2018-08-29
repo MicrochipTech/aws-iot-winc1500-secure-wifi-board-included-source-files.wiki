@@ -10,7 +10,7 @@ http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.h
 Java PC GUI source code can be found in folder [secure-wifi-board-java-desktop-app](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board-included-source-files/tree/master/secure-wifi-board-java-desktop-app)\
 
 # Configuration for the GUI
-Open [config.properties](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board-included-source-files/blob/master/aws-iot-winc1500-secure-wifi-board-included-source-files/src/main/resources/config.properties) and input the AWS Cloud related setting:
+Open [config.properties](https://github.com/MicrochipTech/aws-iot-winc1500-secure-wifi-board-included-source-files/blob/master/secure-wifi-board-java-desktop-app/src/main/resources/config.properties) and input the AWS Cloud related setting:
 
 POOL_ID=<Cognito_User_Pool_ID>\
 CLIENTAPP_ID=<Cognito_User_Pool_App_Client_ID>\
